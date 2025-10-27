@@ -1,0 +1,22 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large geodata / Natural Earth
+Natural_Earth_quick_start/
+data/
+*.zip
+*.tif
+*.tiff
+*.gpkg
+*.geojson
+*.shp
+*.shx
+*.dbf
+*.cpg
+*.prj
+*.qgs
+*~
